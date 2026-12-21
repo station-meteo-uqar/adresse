@@ -1,2 +1,2 @@
-host=aloqtcrhm7og-ats.iot.us-east-2.amazonaws.com
-photo=https://im2zikt2l4cxexox5p744fhmya0dhmai.lambda-url.us-east-2.on.aws/
+host=a31xd4tlh1prh9-ats.iot.us-east-2.amazonaws.com
+photo=https://f4nfdcxdgmdywo3qr7teq5jf7a0xdeft.lambda-url.us-east-2.on.aws/
